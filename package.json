@@ -1,0 +1,23 @@
+{
+  "name": "sibeen-shoes-clean-treatment",
+  "version": "1.0.0",
+  "description": "Digitalisasi Jasa Laundry Sepatu Sibeen. Pesan online, track status pengerjaan sepatu secara real-time.",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite --port 3000 --open",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "laundry-sepatu",
+    "sibeen",
+    "shoes-clean",
+    "shoes-treatment",
+    "spa"
+  ],
+  "author": "Sibeen Developer Team",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

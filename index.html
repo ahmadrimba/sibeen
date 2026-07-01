@@ -1,0 +1,1178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sibeen – Shoes Clean & Treatment</title>
+  <meta name="description" content="Digitalisasi Jasa Laundry Sepatu Sibeen. Pesan online, track status pengerjaan sepatu Anda secara real-time. Layanan cuci, whitening, repaint, recolor, dan treatment sepatu premium.">
+  
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Style CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= CUSTOMER PORTAL WRAPPER ================= -->
+  <div id="customer-portal">
+    <!-- Header / Navbar -->
+    <header>
+      <div class="container navbar">
+        <a href="#" class="logo" onclick="navigateTo('home')">
+          <i class="fa-solid fa-shoe-prints"></i> Sibeen<span>.</span>
+        </a>
+        <button class="menu-toggle" id="mobile-menu-toggle" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#" class="nav-item active" id="nav-home" onclick="navigateTo('home')">Home</a></li>
+          <li><a href="#" class="nav-item" id="nav-layanan" onclick="navigateTo('layanan')">Layanan</a></li>
+          <li><a href="#" class="nav-item" id="nav-booking" onclick="navigateTo('booking')">Booking</a></li>
+          <li><a href="#" class="nav-item" id="nav-tracking" onclick="navigateTo('tracking')">Tracking</a></li>
+          <li><a href="#" class="nav-item" id="nav-faq" onclick="scrollToFaq()">FAQ</a></li>
+          <li><a href="#" class="btn btn-outline btn-sm" onclick="navigateTo('login')"><i class="fa-solid fa-user-gear"></i> Admin Login</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- 1. HOME SECTION -->
+    <section id="home-section" class="active-section animate-fade">
+      <!-- Hero -->
+      <div class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <h1>Jasa Cuci Sepatu Premium <span>Sibeen</span></h1>
+            <p>Berikan perawatan terbaik untuk sepatu kesayangan Anda. Dengan teknologi terkini dan tenaga ahli profesional, kami membersihkan, merawat, dan memulihkan warna sepatu Anda hingga seperti baru lagi.</p>
+            <div class="hero-actions">
+              <a href="#" class="btn btn-primary" onclick="navigateTo('booking')"><i class="fa-solid fa-calendar-check"></i> Booking Online</a>
+              <a href="#" class="btn btn-outline" onclick="navigateTo('tracking')"><i class="fa-solid fa-magnifying-glass"></i> Track Pesanan</a>
+            </div>
+            <div class="hero-stats">
+              <div class="stat-item">
+                <h3>5k+</h3>
+                <p>Pasang Sepatu</p>
+              </div>
+              <div class="stat-item">
+                <h3>99%</h3>
+                <p>Pelanggan Puas</p>
+              </div>
+              <div class="stat-item">
+                <h3>1 Hari</h3>
+                <p>Estimasi Tercepat</p>
+              </div>
+            </div>
+          </div>
+          <div class="hero-image-wrapper">
+            <div class="hero-circle"></div>
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=600&auto=format&fit=crop" alt="Sibeen Shoes Care" class="hero-img" id="hero-img">
+            
+            <div class="floating-badge badge-1">
+              <div class="badge-icon"><i class="fa-solid fa-bolt"></i></div>
+              <div class="badge-text">
+                <span>Fast Cleaning</span>
+                <strong>Hanya 1 Hari</strong>
+              </div>
+            </div>
+            <div class="floating-badge badge-2">
+              <div class="badge-icon"><i class="fa-solid fa-shield-halved"></i></div>
+              <div class="badge-text">
+                <span>Garansi Bersih</span>
+                <strong>Uang Kembali</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Promosi Banner -->
+      <div class="container">
+        <div class="promo-banner">
+          <div class="promo-grid">
+            <div class="promo-text">
+              <h2>Promo Spesial Bulan Ini! 🎉</h2>
+              <p>Diskon 20% untuk semua layanan Deep Cleaning & Whitening. Gunakan kesempatan ini sekarang juga.</p>
+            </div>
+            <div class="promo-action">
+              <a href="#" class="btn" onclick="navigateTo('booking')"><i class="fa-solid fa-tags"></i> Ambil Promo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Layanan Populer -->
+      <div class="container" style="padding-top: 40px; padding-bottom: 40px;">
+        <div class="section-title">
+          <span>Perawatan Terbaik</span>
+          <h2>Layanan Unggulan Kami</h2>
+        </div>
+        <div class="services-grid" id="home-services-list">
+          <!-- Dynamically loaded in JS -->
+        </div>
+        <div class="text-center">
+          <a href="#" class="btn btn-secondary" onclick="navigateTo('layanan')">Lihat Semua Layanan <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Cara Kerja -->
+      <div class="container">
+        <div class="how-it-works">
+          <div class="section-title">
+            <span>Sangat Mudah</span>
+            <h2>Cara Kerja Layanan Sibeen</h2>
+          </div>
+          <div class="steps-grid">
+            <div class="step-card">
+              <div class="step-number">1</div>
+              <h3>Pesan Online</h3>
+              <p>Pilih layanan, isi detail sepatu, dan isi form booking online.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-number">2</div>
+              <h3>Serahkan Sepatu</h3>
+              <p>Antar langsung ke outlet atau gunakan kurir favorit Anda.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-number">3</div>
+              <h3>Proses Pembersihan</h3>
+              <p>Sepatu ditangani ahli dengan cairan pembersih khusus premium.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-number">4</div>
+              <h3>Sepatu Siap!</h3>
+              <p>Pantau status real-time, bayar, dan ambil sepatu bersih Anda.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimoni -->
+      <div class="container" style="padding-top: 20px; padding-bottom: 40px;">
+        <div class="section-title">
+          <span>Testimoni</span>
+          <h2>Kata Mereka Tentang Sibeen</h2>
+        </div>
+        <div class="testimonials-grid" id="testimonials-list">
+          <!-- Dynamically loaded in JS -->
+        </div>
+      </div>
+
+      <!-- FAQ Section -->
+      <div class="container" id="faq-section-target" style="padding-top: 40px; padding-bottom: 60px;">
+        <div class="section-title">
+          <span>FAQ</span>
+          <h2>Pertanyaan Umum (FAQ)</h2>
+        </div>
+        <div class="faq-container">
+          <div class="faq-item">
+            <div class="faq-question">
+              Berapa lama estimasi pengerjaan cuci sepatu?
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </div>
+            <div class="faq-answer">
+              Estimasi pengerjaan bergantung pada layanan yang Anda pilih. Fast Cleaning memakan waktu 1 hari, Deep Cleaning sekitar 2-3 hari, sedangkan pengerjaan repaint atau recolor membutuhkan waktu sekitar 5 hari untuk memastikan hasil cat yang sempurna dan kering maksimal.
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              Apakah bisa melakukan antar-jemput sepatu?
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </div>
+            <div class="faq-answer">
+              Untuk saat ini, pemesanan dilakukan secara online terlebih dahulu kemudian Anda dapat mengantarkan sepatu langsung ke outlet Sibeen atau mengirimkannya menggunakan jasa kurir ojek online (Grab/Gojek/Lalamove) ke alamat kami.
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              Bagaimana cara memantau status cucian sepatu saya?
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </div>
+            <div class="faq-answer">
+              Setelah melakukan booking online, Anda akan mendapatkan "Kode Pesanan" otomatis (contoh: SB-284910). Anda dapat memasukkan kode tersebut di menu "Tracking" pada website ini untuk memantau status pengerjaan secara real-time dari tahap pendaftaran hingga selesai.
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              Bagaimana metode pembayaran yang tersedia?
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </div>
+            <div class="faq-answer">
+              Kami menerima pembayaran secara Tunai di outlet, Transfer Bank (BCA/Mandiri), dan juga pembayaran praktis menggunakan scan QRIS. Pembayaran dapat dilakukan setelah status sepatu dikonfirmasi oleh admin.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. LAYANAN SECTION -->
+    <section id="layanan-section" class="animate-fade">
+      <div class="container">
+        <div class="section-title">
+          <span>Menu Layanan</span>
+          <h2>Daftar Harga & Perawatan Sepatu</h2>
+        </div>
+        <div class="services-grid" id="full-services-list">
+          <!-- Dynamically loaded in JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. BOOKING SECTION -->
+    <section id="booking-section" class="animate-fade">
+      <div class="container">
+        <div class="section-title">
+          <span>Booking Online</span>
+          <h2>Formulir Pendaftaran Cuci Sepatu</h2>
+        </div>
+        
+        <!-- Form Booking -->
+        <div class="form-container" id="booking-form-wrap">
+          <form id="booking-form" novalidate>
+            <div class="form-grid">
+              
+              <!-- Nama Lengkap -->
+              <div class="form-group">
+                <label for="booking-nama" class="form-label">Nama Lengkap <span>*</span></label>
+                <input type="text" id="booking-nama" class="form-control" placeholder="Masukkan nama lengkap Anda" required>
+                <small class="error-msg" style="color: var(--danger); font-size: 11px; display: none;">Nama wajib diisi</small>
+              </div>
+
+              <!-- Nomor HP -->
+              <div class="form-group">
+                <label for="booking-phone" class="form-label">Nomor WhatsApp <span>*</span></label>
+                <input type="tel" id="booking-phone" class="form-control" placeholder="Contoh: 081234567890" required>
+                <small class="error-msg" style="color: var(--danger); font-size: 11px; display: none;">Nomor HP minimal 10 digit</small>
+              </div>
+
+              <!-- Jenis Sepatu -->
+              <div class="form-group">
+                <label for="booking-jenis" class="form-label">Jenis Sepatu <span>*</span></label>
+                <select id="booking-jenis" class="form-control" required>
+                  <option value="" disabled selected>-- Pilih Jenis Sepatu --</option>
+                  <option value="Sneakers">Sneakers</option>
+                  <option value="Running / Sport">Running / Sport</option>
+                  <option value="Leather / Kulit">Leather / Kulit</option>
+                  <option value="Suede">Suede</option>
+                  <option value="Canvas">Canvas</option>
+                  <option value="Boots">Boots</option>
+                  <option value="Flat Shoes / Heels">Flat Shoes / Heels</option>
+                  <option value="Lainnya">Lainnya</option>
+                </select>
+                <small class="error-msg" style="color: var(--danger); font-size: 11px; display: none;">Jenis sepatu wajib dipilih</small>
+              </div>
+
+              <!-- Merk Sepatu -->
+              <div class="form-group">
+                <label for="booking-merk" class="form-label">Merk Sepatu <span>*</span></label>
+                <input type="text" id="booking-merk" class="form-control" placeholder="Contoh: Nike, Adidas, Vans" required>
+                <small class="error-msg" style="color: var(--danger); font-size: 11px; display: none;">Merk wajib diisi</small>
+              </div>
+
+              <!-- Warna Sepatu -->
+              <div class="form-group">
+                <label for="booking-warna" class="form-label">Warna Sepatu</label>
+                <input type="text" id="booking-warna" class="form-control" placeholder="Contoh: Putih, Hitam Merah">
+              </div>
+
+              <!-- Kondisi Sepatu -->
+              <div class="form-group">
+                <label for="booking-kondisi" class="form-label">Kondisi Sepatu</label>
+                <select id="booking-kondisi" class="form-control">
+                  <option value="Berdebu / Sedikit Kotor">Berdebu / Sedikit Kotor</option>
+                  <option value="Sangat Kotor / Lumpur">Sangat Kotor / Lumpur</option>
+                  <option value="Menguning (Unyellowing)">Menguning (Unyellowing)</option>
+                  <option value="Warna Pudar (Butuh Repaint)">Warna Pudar (Butuh Repaint)</option>
+                  <option value="Ada Kerusakan Kecil">Ada Kerusakan Kecil</option>
+                </select>
+              </div>
+
+              <!-- Pilihan Layanan -->
+              <div class="form-group">
+                <label for="booking-layanan" class="form-label">Layanan Perawatan <span>*</span></label>
+                <select id="booking-layanan" class="form-control" required>
+                  <option value="" disabled selected>-- Pilih Layanan --</option>
+                  <!-- Dynamically loaded -->
+                </select>
+                <small class="error-msg" style="color: var(--danger); font-size: 11px; display: none;">Layanan wajib dipilih</small>
+              </div>
+
+              <!-- Upload Foto -->
+              <div class="form-group">
+                <label class="form-label">Foto Sepatu Saat Ini</label>
+                <div class="file-upload">
+                  <input type="file" id="booking-foto" class="file-upload-input" accept="image/*">
+                  <i class="fa-solid fa-cloud-arrow-up file-upload-icon"></i>
+                  <div class="file-upload-text">Tarik foto kesini atau <span>klik untuk upload</span></div>
+                </div>
+                <div class="file-preview" id="booking-photo-preview">
+                  <img src="" alt="Preview Sepatu">
+                </div>
+              </div>
+
+              <!-- Catatan Tambahan -->
+              <div class="form-group full-width">
+                <label for="booking-catatan" class="form-label">Catatan Tambahan / Request Khusus</label>
+                <textarea id="booking-catatan" class="form-control" rows="3" placeholder="Contoh: Mohon insole dibersihkan lebih teliti, tali sepatu diganti baru, dll."></textarea>
+              </div>
+
+            </div>
+
+            <button type="submit" class="btn btn-primary w-full"><i class="fa-solid fa-paper-plane"></i> Kirim Form Booking</button>
+          </form>
+        </div>
+
+        <!-- Success Message (Initially Hidden) -->
+        <div class="booking-success-card animate-scale" id="booking-success-wrap" style="display: none;">
+          <div class="success-icon-wrap">
+            <i class="fa-solid fa-check"></i>
+          </div>
+          <h3>Pemesanan Berhasil Dibuat!</h3>
+          <p>Terima kasih telah melakukan pemesanan. Simpan Kode Pesanan Anda di bawah ini untuk melacak status pengerjaan.</p>
+          
+          <div class="booking-code-box">
+            <span id="created-booking-code">SB-XXXXXX</span>
+            <button class="copy-btn" onclick="copyBookingCode()" title="Salin Kode"><i class="fa-regular fa-copy"></i></button>
+          </div>
+          
+          <p style="font-size: 12px; color: var(--text-secondary); margin-bottom: 24px;">Silakan kirim atau antar sepatu Anda ke outlet Sibeen. Status pesanan akan diverifikasi oleh Admin setelah sepatu kami terima.</p>
+          
+          <div class="d-flex gap-2 justify-content-center">
+            <a href="#" class="btn btn-outline" onclick="resetBookingForm()">Buat Pesanan Baru</a>
+            <a href="#" class="btn btn-primary" onclick="trackFromSuccess()">Track Pesanan <i class="fa-solid fa-circle-right"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. TRACKING SECTION -->
+    <section id="tracking-section" class="animate-fade">
+      <div class="container">
+        <div class="section-title">
+          <span>Lacak Sepatu</span>
+          <h2>Pantau Status Pengerjaan Real-Time</h2>
+        </div>
+
+        <!-- Search Bar -->
+        <div class="tracking-search-card">
+          <p class="text-center mb-4" style="font-size: 14px; color: var(--text-secondary);">Masukkan Kode Pesanan Anda (contoh: <strong>SB-104928</strong>) untuk melacak status.</p>
+          <div class="search-input-group">
+            <input type="text" id="track-code-input" class="form-control" placeholder="Masukkan Kode Pesanan (SB-XXXXXX)">
+            <button class="btn btn-primary" onclick="searchTrackingOrder()"><i class="fa-solid fa-magnifying-glass"></i> Cari</button>
+          </div>
+          <div id="tracking-error" style="color: var(--danger); font-size: 12px; margin-top: 10px; display: none;" class="text-center"></div>
+        </div>
+
+        <!-- Tracking Result (Initially Hidden) -->
+        <div class="tracking-result-wrap" id="tracking-result-wrap" style="display: none;">
+          <div class="tracking-result-grid animate-scale">
+            
+            <!-- Detail Informasi Pesanan -->
+            <div>
+              <div class="tracking-info-card">
+                <div class="tracking-info-header">
+                  <h3>Detail Pesanan</h3>
+                  <span class="badge" id="track-payment-status">Belum Bayar</span>
+                </div>
+                <div class="info-list">
+                  <div class="info-item">
+                    <span class="info-label">Kode Pesanan</span>
+                    <span class="info-value" id="track-order-code">SB-XXXXXX</span>
+                  </div>
+                  <div class="info-item">
+                    <span class="info-label">Nama Pelanggan</span>
+                    <span class="info-value" id="track-cust-name">Rimba</span>
+                  </div>
+                  <div class="info-item">
+                    <span class="info-label">No. WhatsApp</span>
+                    <span class="info-value" id="track-cust-phone">081234567890</span>
+                  </div>
+                  <div class="info-item">
+                    <span class="info-label">Detail Sepatu</span>
+                    <span class="info-value" id="track-shoe-detail">Nike Air Force (Putih)</span>
+                  </div>
+                  <div class="info-item">
+                    <span class="info-label">Layanan Perawatan</span>
+                    <span class="info-value" id="track-service-name">Whitening</span>
+                  </div>
+                  <div class="info-item">
+                    <span class="info-label">Estimasi Selesai</span>
+                    <span class="info-value" id="track-est-completion">2 Hari</span>
+                  </div>
+                  <div class="info-item" style="border-top: 1px solid var(--border); padding-top: 16px; margin-top: 8px;">
+                    <span class="info-label" style="font-weight: 700;">Total Tagihan</span>
+                    <span class="info-value" style="font-weight: 700; color: var(--primary); font-size: 18px;" id="track-total-price">Rp 60.000</span>
+                  </div>
+                </div>
+                
+                <!-- Action Buttons based on status -->
+                <div style="margin-top: 24px;" class="d-flex gap-2">
+                  <button class="btn btn-success w-full" id="track-pay-btn" onclick="openPaymentModal()"><i class="fa-solid fa-wallet"></i> Bayar Sekarang</button>
+                  <a href="" target="_blank" class="btn btn-outline btn-icon" id="track-wa-btn" title="Hubungi Admin WA"><i class="fa-brands fa-whatsapp" style="font-size: 18px; color: #22c55e;"></i></a>
+                </div>
+              </div>
+              
+              <!-- Before / After Images -->
+              <div class="tracking-info-card" style="margin-top: 24px;">
+                <h3 style="font-size: 16px; font-weight:700; margin-bottom: 16px; color: var(--secondary);">Dokumentasi Hasil Perawatan</h3>
+                <div class="before-after-box">
+                  <div class="photo-compare">
+                    <p>Sebelum (Before)</p>
+                    <img id="track-img-before" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=300" alt="Sebelum Cleaning">
+                  </div>
+                  <div class="photo-compare">
+                    <p>Sesudah (After)</p>
+                    <img id="track-img-after" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=300" alt="Menunggu Proses Selesai" style="opacity: 0.5;">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Timeline Status Pengerjaan -->
+            <div class="timeline-card">
+              <h3 style="font-size: 18px; font-weight:700; margin-bottom: 24px; color: var(--secondary); border-bottom: 1px solid var(--border); padding-bottom: 12px;"><i class="fa-solid fa-clock-rotate-left"></i> Riwayat Status Pesanan</h3>
+              
+              <div class="timeline" id="tracking-timeline-box">
+                <!-- Dynamically loaded in JS -->
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. LOGIN ADMIN SECTION -->
+    <section id="login-section" class="animate-fade">
+      <div class="container">
+        <div class="login-card">
+          <div class="login-header">
+            <a href="#" class="logo" style="margin-bottom: 16px; justify-content: center;">
+              <i class="fa-solid fa-shoe-prints"></i> Sibeen<span>.</span>
+            </a>
+            <h2>Login Dashboard Admin</h2>
+          </div>
+          
+          <form id="login-form">
+            <div class="form-group">
+              <label for="login-email" class="form-label">Email Administrator <span>*</span></label>
+              <input type="email" id="login-email" class="form-control" placeholder="admin@sibeen.com" required>
+            </div>
+            
+            <div class="form-group" style="margin-bottom: 24px;">
+              <label for="login-password" class="form-label">Password <span>*</span></label>
+              <input type="password" id="login-password" class="form-control" placeholder="••••••••" required>
+            </div>
+            
+            <div id="login-error" style="color: var(--danger); font-size: 12px; margin-bottom: 16px; display: none;">Email atau password salah.</div>
+            
+            <button type="submit" class="btn btn-primary w-full"><i class="fa-solid fa-right-to-bracket"></i> Masuk Ke Dashboard</button>
+          </form>
+          
+          <div class="text-center mt-4">
+            <a href="#" style="font-size: 12px; color: var(--text-secondary); text-decoration: none;" onclick="navigateTo('home')"><i class="fa-solid fa-arrow-left"></i> Kembali ke Halaman Utama</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <a href="#" class="footer-logo" onclick="navigateTo('home')">
+            <i class="fa-solid fa-shoe-prints"></i> Sibeen<span>.</span>
+          </a>
+          <p class="footer-text">Sibeen Laundry Sepatu menyediakan jasa cleaning, whitening, repaint, recolor, dan treatment sepatu kesayangan Anda dengan hasil maksimal dan proses tracking modern real-time.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Menu Cepat</h4>
+          <ul>
+            <li><a href="#" onclick="navigateTo('home')">Home</a></li>
+            <li><a href="#" onclick="navigateTo('layanan')">Layanan</a></li>
+            <li><a href="#" onclick="navigateTo('booking')">Booking Online</a></li>
+            <li><a href="#" onclick="navigateTo('tracking')">Lacak Pesanan</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Layanan Kami</h4>
+          <ul>
+            <li><a href="#" onclick="navigateTo('layanan')">Deep Cleaning</a></li>
+            <li><a href="#" onclick="navigateTo('layanan')">Fast Cleaning</a></li>
+            <li><a href="#" onclick="navigateTo('layanan')">Repaint / Recolor</a></li>
+            <li><a href="#" onclick="navigateTo('layanan')">Unyellowing</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Hubungi Kami</h4>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Jl. Tekno Raya No. 42, Jakarta, Indonesia</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span id="footer-setting-phone">+62 812-3456-7890</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span id="footer-setting-email">info@sibeen.com</span>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <div>
+          &copy; 2026 Sibeen Shoes Care. Hak Cipta Dilindungi.
+        </div>
+        <div class="footer-socials">
+          <a href="#" class="footer-social-link"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="footer-social-link"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" class="footer-social-link"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+
+  <!-- ================= ADMINISTRATOR PORTAL WRAPPER (Initially Hidden) ================= -->
+  <div id="admin-portal" style="display: none;">
+    <div class="admin-container">
+      
+      <!-- Admin Sidebar -->
+      <aside class="admin-sidebar">
+        <a href="#" class="admin-logo">
+          <i class="fa-solid fa-shoe-prints"></i> Sibeen<span>.</span>
+        </a>
+        <nav style="flex-grow: 1;">
+          <ul class="admin-menu">
+            <li>
+              <a class="admin-menu-link active" onclick="switchAdminView('dashboard')" id="menu-dash">
+                <i class="fa-solid fa-chart-line"></i> <span>Dashboard</span>
+              </a>
+            </li>
+            <li>
+              <a class="admin-menu-link" onclick="switchAdminView('pesanan')" id="menu-orders">
+                <i class="fa-solid fa-list-check"></i> <span>Kelola Pesanan</span>
+              </a>
+            </li>
+            <li>
+              <a class="admin-menu-link" onclick="switchAdminView('pelanggan')" id="menu-custs">
+                <i class="fa-solid fa-users"></i> <span>Pelanggan</span>
+              </a>
+            </li>
+            <li>
+              <a class="admin-menu-link" onclick="switchAdminView('layanan')" id="menu-servs">
+                <i class="fa-solid fa-hand-holding-hand"></i> <span>Layanan</span>
+              </a>
+            </li>
+            <li>
+              <a class="admin-menu-link" onclick="switchAdminView('pembayaran')" id="menu-payments">
+                <i class="fa-solid fa-wallet"></i> <span>Pembayaran</span>
+              </a>
+            </li>
+            <li>
+              <a class="admin-menu-link" onclick="switchAdminView('laporan')" id="menu-reports">
+                <i class="fa-solid fa-file-invoice-dollar"></i> <span>Laporan Transaksi</span>
+              </a>
+            </li>
+            <li>
+              <a class="admin-menu-link" onclick="switchAdminView('pengaturan')" id="menu-settings">
+                <i class="fa-solid fa-gears"></i> <span>Pengaturan</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <a class="admin-menu-link admin-logout-btn" onclick="logoutAdmin()">
+          <i class="fa-solid fa-right-from-bracket"></i> <span>Logout</span>
+        </a>
+      </aside>
+
+      <!-- Admin Main Area -->
+      <main class="admin-main">
+        
+        <!-- Header -->
+        <div class="admin-header">
+          <div class="admin-title">
+            <h1 id="admin-view-title">Dashboard</h1>
+            <p id="admin-view-subtitle">Ringkasan operasional laundry sepatu hari ini.</p>
+          </div>
+          <div class="admin-profile-wrap">
+            <button class="admin-notification-btn" onclick="checkNotification()" title="Notifikasi">
+              <i class="fa-regular fa-bell"></i>
+              <span class="admin-notification-badge" id="notif-badge" style="display: none;"></span>
+            </button>
+            <div class="admin-user">
+              <div class="admin-avatar">A</div>
+              <div style="font-size: 13px;">
+                <strong style="display: block;">Budi Sibeen</strong>
+                <span style="color: var(--text-muted); font-size: 11px;">Owner & Admin</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 1. VIEW: DASHBOARD -->
+        <div id="view-dashboard" class="admin-subview animate-fade">
+          <!-- Stats Row -->
+          <div class="admin-stats-grid">
+            <div class="admin-stat-card">
+              <div class="admin-stat-info">
+                <h4>Total Pesanan</h4>
+                <h2 id="stat-total-orders">0</h2>
+                <div class="admin-stat-growth positive"><i class="fa-solid fa-arrow-trend-up"></i> +12% vs bln lalu</div>
+              </div>
+              <div class="admin-stat-icon"><i class="fa-solid fa-briefcase"></i></div>
+            </div>
+            
+            <div class="admin-stat-card">
+              <div class="admin-stat-info">
+                <h4>Proses Cleaning</h4>
+                <h2 id="stat-cleaning-orders">0</h2>
+                <div class="admin-stat-growth positive" style="color: var(--warning);"><i class="fa-solid fa-circle-play"></i> Sedang dikerjakan</div>
+              </div>
+              <div class="admin-stat-icon" style="background-color: var(--warning-light); color: var(--warning);"><i class="fa-solid fa-soap"></i></div>
+            </div>
+
+            <div class="admin-stat-card">
+              <div class="admin-stat-info">
+                <h4>Pendapatan Hari Ini</h4>
+                <h2 id="stat-revenue-today">Rp 0</h2>
+                <div class="admin-stat-growth positive"><i class="fa-solid fa-circle-check"></i> Target tercapai</div>
+              </div>
+              <div class="admin-stat-icon" style="background-color: var(--success-light); color: var(--success);"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+            </div>
+
+            <div class="admin-stat-card">
+              <div class="admin-stat-info">
+                <h4>Menunggu Verifikasi</h4>
+                <h2 id="stat-pending-payments">0</h2>
+                <div class="admin-stat-growth negative" id="growth-pending-pay" style="color: var(--danger);"><i class="fa-solid fa-circle-exclamation"></i> Segera verifikasi</div>
+              </div>
+              <div class="admin-stat-icon" style="background-color: var(--danger-light); color: var(--danger);"><i class="fa-solid fa-receipt"></i></div>
+            </div>
+          </div>
+
+          <!-- Charts Row -->
+          <div class="charts-grid">
+            <!-- Weekly revenue simulation -->
+            <div class="chart-card">
+              <div class="chart-card-header">
+                <h3>Omset Mingguan (Simulasi)</h3>
+                <span style="font-size: 12px; color: var(--text-muted);">Minggu Terakhir</span>
+              </div>
+              <div class="bar-chart-container" id="bar-chart-wrap">
+                <!-- Dynamically constructed via JS with custom tooltips -->
+              </div>
+            </div>
+            
+            <!-- Best selling services -->
+            <div class="chart-card">
+              <div class="chart-card-header">
+                <h3>Layanan Terlaris</h3>
+                <span style="font-size: 12px; color: var(--text-muted);">Bulan Ini</span>
+              </div>
+              <div class="popular-services-list" id="popular-services-wrap">
+                <!-- Dynamically loaded via JS -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Recent Orders Table -->
+          <div class="table-card">
+            <div class="table-header">
+              <h3>Aktivitas Pesanan Terbaru</h3>
+              <a href="#" class="btn btn-secondary btn-sm" onclick="switchAdminView('pesanan')">Lihat Semua Pesanan</a>
+            </div>
+            <div class="table-responsive">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Kode</th>
+                    <th>Pelanggan</th>
+                    <th>Sepatu / Merk</th>
+                    <th>Layanan</th>
+                    <th>Status</th>
+                    <th>Pembayaran</th>
+                    <th>Aksi</th>
+                  </tr>
+                </thead>
+                <tbody id="dashboard-recent-orders">
+                  <!-- JS generated -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. VIEW: PESANAN -->
+        <div id="view-pesanan" class="admin-subview animate-fade" style="display: none;">
+          <div class="table-card">
+            <div class="table-header">
+              <h3>Daftar Pesanan Laundry</h3>
+              <div class="table-actions">
+                <div class="search-bar">
+                  <i class="fa-solid fa-magnifying-glass search-bar-icon"></i>
+                  <input type="text" id="order-search-input" placeholder="Cari nama / kode / merk..." onkeyup="filterOrdersTable()">
+                </div>
+                <select id="order-status-filter" class="form-control" style="width: 180px; padding: 8px 12px;" onchange="filterOrdersTable()">
+                  <option value="">Semua Status</option>
+                  <option value="Booking Dibuat">Booking Dibuat</option>
+                  <option value="Menunggu Konfirmasi">Menunggu Konfirmasi</option>
+                  <option value="Sepatu Diterima">Sepatu Diterima</option>
+                  <option value="Antrian">Antrian</option>
+                  <option value="Cleaning">Cleaning</option>
+                  <option value="Drying">Drying</option>
+                  <option value="Treatment">Treatment</option>
+                  <option value="Quality Check">Quality Check</option>
+                  <option value="Packing">Packing</option>
+                  <option value="Siap Diambil">Siap Diambil</option>
+                  <option value="Selesai">Selesai</option>
+                </select>
+              </div>
+            </div>
+            <div class="table-responsive">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Kode</th>
+                    <th>Nama Pelanggan</th>
+                    <th>Sepatu</th>
+                    <th>Layanan</th>
+                    <th>Status Progres</th>
+                    <th>Pembayaran</th>
+                    <th>Total</th>
+                    <th>Aksi</th>
+                  </tr>
+                </thead>
+                <tbody id="admin-orders-table-body">
+                  <!-- JS generated -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. VIEW: PELANGGAN -->
+        <div id="view-pelanggan" class="admin-subview animate-fade" style="display: none;">
+          <div class="table-card">
+            <div class="table-header">
+              <h3>Manajemen Pelanggan</h3>
+              <div class="table-actions">
+                <div class="search-bar">
+                  <i class="fa-solid fa-magnifying-glass search-bar-icon"></i>
+                  <input type="text" id="cust-search-input" placeholder="Cari nama / nomor HP..." onkeyup="filterCustomersTable()">
+                </div>
+              </div>
+            </div>
+            <div class="table-responsive">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>No</th>
+                    <th>Nama Pelanggan</th>
+                    <th>Nomor WhatsApp</th>
+                    <th>Total Pesanan</th>
+                    <th>Total Transaksi</th>
+                    <th>Aksi</th>
+                  </tr>
+                </thead>
+                <tbody id="admin-customers-table-body">
+                  <!-- JS generated -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. VIEW: LAYANAN -->
+        <div id="view-layanan" class="admin-subview animate-fade" style="display: none;">
+          <div class="table-card">
+            <div class="table-header">
+              <h3>Daftar Layanan Laundry Sepatu</h3>
+              <button class="btn btn-primary btn-sm" onclick="openAddServiceModal()"><i class="fa-solid fa-plus"></i> Tambah Layanan</button>
+            </div>
+            <div class="table-responsive">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>No</th>
+                    <th>Nama Layanan</th>
+                    <th>Deskripsi</th>
+                    <th>Estimasi Waktu</th>
+                    <th>Tarif / Harga</th>
+                    <th>Aksi</th>
+                  </tr>
+                </thead>
+                <tbody id="admin-services-table-body">
+                  <!-- JS generated -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. VIEW: PEMBAYARAN -->
+        <div id="view-pembayaran" class="admin-subview animate-fade" style="display: none;">
+          <div class="table-card">
+            <div class="table-header">
+              <h3>Verifikasi Pembayaran Pelanggan</h3>
+            </div>
+            <div class="table-responsive">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Kode Pesanan</th>
+                    <th>Pelanggan</th>
+                    <th>Total Tagihan</th>
+                    <th>Metode</th>
+                    <th>Bukti Bayar</th>
+                    <th>Status</th>
+                    <th>Aksi</th>
+                  </tr>
+                </thead>
+                <tbody id="admin-payments-table-body">
+                  <!-- JS generated -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. VIEW: LAPORAN -->
+        <div id="view-laporan" class="admin-subview animate-fade" style="display: none;">
+          <div class="reports-filter-card">
+            <div class="reports-filter-grid">
+              <div class="form-group" style="margin-bottom: 0;">
+                <label class="form-label">Tanggal Mulai</label>
+                <input type="date" id="report-start-date" class="form-control">
+              </div>
+              <div class="form-group" style="margin-bottom: 0;">
+                <label class="form-label">Tanggal Akhir</label>
+                <input type="date" id="report-end-date" class="form-control">
+              </div>
+              <div class="form-group" style="margin-bottom: 0;">
+                <label class="form-label">Status Pesanan</label>
+                <select id="report-status-filter" class="form-control">
+                  <option value="">Semua Status</option>
+                  <option value="Selesai">Selesai</option>
+                  <option value="Belum Selesai">Sedang Proses</option>
+                </select>
+              </div>
+              <div style="display: flex; gap: 8px;">
+                <button class="btn btn-primary w-full" onclick="generateReportData()"><i class="fa-solid fa-filter"></i> Filter</button>
+                <button class="btn btn-outline" onclick="resetReportFilter()" title="Reset"><i class="fa-solid fa-rotate-right"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Printable Area Container -->
+          <div class="report-preview-box" id="printable-report-area">
+            <div class="report-header-layout">
+              <div class="report-title">
+                <h2>SIBEEN SHOES CLEAN & TREATMENT</h2>
+                <p>Laporan Transaksi Jasa Laundry Sepatu</p>
+                <p style="font-size: 12px; font-weight: normal; color: var(--text-secondary); margin-top: 4px;" id="report-selected-date-range">Periode: Semua Waktu</p>
+              </div>
+              <div class="report-meta-info">
+                <p><strong>Dicetak Oleh:</strong> Admin Budi</p>
+                <p><strong>Tanggal Cetak:</strong> <span id="report-print-date">01-07-2026</span></p>
+              </div>
+            </div>
+
+            <!-- Report Stats Preview -->
+            <div style="display: flex; justify-content: space-around; background-color: var(--background); padding: 16px; border-radius: var(--radius-md); margin-bottom: 24px; text-align: center;">
+              <div>
+                <span style="font-size: 11px; color: var(--text-muted); text-transform: uppercase;">Total Transaksi</span>
+                <h4 style="font-size: 18px; color: var(--secondary);" id="report-summary-orders">0 Pesanan</h4>
+              </div>
+              <div style="border-left: 1px solid var(--border); border-right: 1px solid var(--border); padding: 0 40px;">
+                <span style="font-size: 11px; color: var(--text-muted); text-transform: uppercase;">Total Omset (Lunas)</span>
+                <h4 style="font-size: 18px; color: var(--success);" id="report-summary-revenue">Rp 0</h4>
+              </div>
+              <div>
+                <span style="font-size: 11px; color: var(--text-muted); text-transform: uppercase;">Belum Bayar / Piutang</span>
+                <h4 style="font-size: 18px; color: var(--danger);" id="report-summary-receivable">Rp 0</h4>
+              </div>
+            </div>
+
+            <!-- Report Table -->
+            <table class="admin-table" style="box-shadow: none; border: 1px solid var(--border);">
+              <thead>
+                <tr>
+                  <th style="padding: 10px 16px; font-size:11px;">Tanggal</th>
+                  <th style="padding: 10px 16px; font-size:11px;">Kode</th>
+                  <th style="padding: 10px 16px; font-size:11px;">Pelanggan</th>
+                  <th style="padding: 10px 16px; font-size:11px;">Sepatu</th>
+                  <th style="padding: 10px 16px; font-size:11px;">Layanan</th>
+                  <th style="padding: 10px 16px; font-size:11px;">Pembayaran</th>
+                  <th style="padding: 10px 16px; font-size:11px; text-align: right;">Total</th>
+                </tr>
+              </thead>
+              <tbody id="report-table-body">
+                <!-- JS generated -->
+              </tbody>
+            </table>
+          </div>
+          
+          <!-- Actions outside printable box -->
+          <div style="display: flex; gap: 12px; max-width: 800px; margin: 24px auto 0 auto; justify-content: flex-end;">
+            <button class="btn btn-outline" onclick="exportReportToExcel()"><i class="fa-solid fa-file-excel" style="color: #16a34a;"></i> Export ke Excel (CSV)</button>
+            <button class="btn btn-primary" onclick="printReportDocument()"><i class="fa-solid fa-print"></i> Cetak Laporan (PDF)</button>
+          </div>
+        </div>
+
+        <!-- 7. VIEW: PENGATURAN -->
+        <div id="view-pengaturan" class="admin-subview animate-fade" style="display: none;">
+          <div class="table-card" style="padding: 30px;">
+            <h3 style="font-size: 18px; font-weight:700; margin-bottom: 24px; color: var(--secondary); border-bottom: 1px solid var(--border); padding-bottom: 12px;"><i class="fa-solid fa-sliders"></i> Pengaturan Toko Sibeen</h3>
+            
+            <form id="settings-form">
+              <div class="settings-grid">
+                <div>
+                  <div class="form-group">
+                    <label for="set-shop-name" class="form-label">Nama Laundry Sepatu</label>
+                    <input type="text" id="set-shop-name" class="form-control" value="Sibeen Shoes Clean & Treatment">
+                  </div>
+                  <div class="form-group">
+                    <label for="set-phone" class="form-label">Nomor WhatsApp Admin</label>
+                    <input type="text" id="set-phone" class="form-control" value="+6281234567890">
+                  </div>
+                  <div class="form-group">
+                    <label for="set-email" class="form-label">Email Kontak</label>
+                    <input type="email" id="set-email" class="form-control" value="info@sibeen.com">
+                  </div>
+                  <div class="form-group">
+                    <label for="set-address" class="form-label">Alamat Lengkap Outlet</label>
+                    <textarea id="set-address" class="form-control" rows="3">Jl. Tekno Raya No. 42, Jakarta, Indonesia</textarea>
+                  </div>
+                </div>
+                
+                <div>
+                  <div class="form-group">
+                    <label class="form-label">Metode Pembayaran QRIS (QR Code)</label>
+                    <div class="file-upload" style="padding: 16px; margin-bottom: 12px;">
+                      <input type="file" id="set-qris-file" class="file-upload-input" accept="image/*">
+                      <i class="fa-solid fa-qrcode file-upload-icon"></i>
+                      <div class="file-upload-text">Klik untuk ganti <span>QRIS Code</span></div>
+                    </div>
+                    <div class="text-center">
+                      <img id="settings-qris-preview" src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=Sibeen%20Shoes%20Care" alt="QRIS Sibeen" style="max-width: 140px; border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 4px;">
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <button type="submit" class="btn btn-primary" style="margin-top: 20px;"><i class="fa-solid fa-floppy-disk"></i> Simpan Semua Perubahan</button>
+            </form>
+          </div>
+        </div>
+
+      </main>
+
+    </div>
+  </div>
+
+
+  <!-- ================= MODAL DIALOGS ================= -->
+
+  <!-- 1. MODAL: DETAIL & UPDATE PESANAN (ADMIN) -->
+  <div class="modal" id="order-detail-modal">
+    <div class="modal-content admin-modal">
+      <div class="modal-header">
+        <h3 class="modal-title" id="od-modal-title">Detail & Update Pesanan</h3>
+        <button class="modal-close" onclick="closeModal('order-detail-modal')">&times;</button>
+      </div>
+      
+      <div class="detail-modal-list">
+        <div class="detail-modal-row">
+          <span class="detail-modal-label">Kode Pesanan</span>
+          <span class="detail-modal-value" id="od-code">SB-XXXXXX</span>
+        </div>
+        <div class="detail-modal-row">
+          <span class="detail-modal-label">Pelanggan</span>
+          <span class="detail-modal-value" id="od-name">Rimba</span>
+        </div>
+        <div class="detail-modal-row">
+          <span class="detail-modal-label">WhatsApp</span>
+          <span class="detail-modal-value" id="od-phone">0812-3456-7890</span>
+        </div>
+        <div class="detail-modal-row">
+          <span class="detail-modal-label">Sepatu</span>
+          <span class="detail-modal-value" id="od-shoe">Sneakers Nike (White)</span>
+        </div>
+        <div class="detail-modal-row">
+          <span class="detail-modal-label">Layanan</span>
+          <span class="detail-modal-value" id="od-service">Deep Cleaning</span>
+        </div>
+        <div class="detail-modal-row">
+          <span class="detail-modal-label">Catatan</span>
+          <span class="detail-modal-value" id="od-note" style="max-width: 250px; text-align: right;">-</span>
+        </div>
+      </div>
+      
+      <!-- Update Form -->
+      <form id="order-update-form">
+        <input type="hidden" id="od-id">
+        
+        <div class="form-grid" style="grid-template-columns: 1fr 1fr; margin-bottom: 20px;">
+          <!-- Status Pengerjaan -->
+          <div class="form-group" style="margin-bottom: 0;">
+            <label for="od-status-select" class="form-label">Status Progres</label>
+            <select id="od-status-select" class="form-control">
+              <option value="Booking Dibuat">Booking Dibuat</option>
+              <option value="Menunggu Konfirmasi">Menunggu Konfirmasi</option>
+              <option value="Sepatu Diterima">Sepatu Diterima</option>
+              <option value="Antrian">Antrian</option>
+              <option value="Cleaning">Cleaning</option>
+              <option value="Drying">Drying</option>
+              <option value="Treatment">Treatment</option>
+              <option value="Quality Check">Quality Check</option>
+              <option value="Packing">Packing</option>
+              <option value="Siap Diambil">Siap Diambil</option>
+              <option value="Selesai">Selesai</option>
+            </select>
+          </div>
+          
+          <!-- Status Pembayaran -->
+          <div class="form-group" style="margin-bottom: 0;">
+            <label for="od-payment-select" class="form-label">Status Pembayaran</label>
+            <select id="od-payment-select" class="form-control">
+              <option value="Belum Bayar">Belum Bayar</option>
+              <option value="Menunggu Verifikasi">Menunggu Verifikasi</option>
+              <option value="Lunas">Lunas</option>
+            </select>
+          </div>
+
+          <!-- Estimasi Selesai -->
+          <div class="form-group" style="margin-bottom: 0;">
+            <label for="od-est-select" class="form-label">Estimasi Selesai</label>
+            <input type="text" id="od-est-select" class="form-control" placeholder="Contoh: 2 Hari, 1 Jam">
+          </div>
+
+          <!-- Total Biaya -->
+          <div class="form-group" style="margin-bottom: 0;">
+            <label for="od-price-input" class="form-label">Tarif Total (Rp)</label>
+            <input type="number" id="od-price-input" class="form-control">
+          </div>
+        </div>
+
+        <!-- Before / After Images (upload after photo) -->
+        <div style="margin-bottom: 24px;">
+          <h4 style="font-size: 13px; font-weight:700; margin-bottom: 8px; color: var(--text-primary);">Dokumentasi Pengerjaan</h4>
+          <div class="before-after-box" style="margin-top: 0;">
+            <div class="photo-compare" style="padding: 8px;">
+              <p style="font-size: 11px;">Sebelum (Before)</p>
+              <img id="od-img-before-preview" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=300" style="height: 100px;">
+            </div>
+            <div class="photo-compare" style="padding: 8px; border: 1px dashed var(--primary);">
+              <p style="font-size: 11px; color: var(--primary);">Setelah (After) <span>(Klik upload)</span></p>
+              <input type="file" id="od-img-after-file" class="file-upload-input" accept="image/*" style="height: 100px; width: 100%; top: 25px; left: 0;">
+              <img id="od-img-after-preview" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=300" style="height: 100px; opacity: 0.5;">
+            </div>
+          </div>
+        </div>
+        
+        <button type="submit" class="btn btn-primary w-full"><i class="fa-solid fa-floppy-disk"></i> Update Data Pesanan</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 2. MODAL: CRUD LAYANAN (ADD & EDIT) -->
+  <div class="modal" id="service-crud-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="modal-title" id="srv-modal-title">Tambah Layanan Baru</h3>
+        <button class="modal-close" onclick="closeModal('service-crud-modal')">&times;</button>
+      </div>
+      <form id="service-crud-form">
+        <input type="hidden" id="srv-id">
+        <div class="form-group">
+          <label for="srv-name" class="form-label">Nama Layanan <span>*</span></label>
+          <input type="text" id="srv-name" class="form-control" placeholder="Contoh: Whitening Treatment" required>
+        </div>
+        <div class="form-group">
+          <label for="srv-desc" class="form-label">Deskripsi Layanan</label>
+          <textarea id="srv-desc" class="form-control" rows="2" placeholder="Membersihkan noda kuning membandel pada midsole sepatu..."></textarea>
+        </div>
+        <div class="form-grid" style="grid-template-columns: 1fr 1fr; margin-bottom: 20px;">
+          <div class="form-group" style="margin-bottom: 0;">
+            <label for="srv-time" class="form-label">Estimasi Waktu <span>*</span></label>
+            <input type="text" id="srv-time" class="form-control" placeholder="Contoh: 2 Hari" required>
+          </div>
+          <div class="form-group" style="margin-bottom: 0;">
+            <label for="srv-price" class="form-label">Tarif Layanan (Rp) <span>*</span></label>
+            <input type="number" id="srv-price" class="form-control" placeholder="60000" required>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary w-full"><i class="fa-solid fa-circle-check"></i> Simpan Layanan</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 3. MODAL: BAYAR SEKARANG (CUSTOMER GATEWAY) -->
+  <div class="modal" id="customer-payment-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="modal-title">Instruksi Pembayaran</h3>
+        <button class="modal-close" onclick="closeModal('customer-payment-modal')">&times;</button>
+      </div>
+      
+      <p style="font-size: 13px; color: var(--text-secondary); margin-bottom: 16px;">Selesaikan pembayaran Anda sebesar <strong id="pay-modal-total-text" style="color: var(--primary);">Rp 60.000</strong> dengan memilih salah satu metode di bawah ini.</p>
+      
+      <!-- Methods Selection -->
+      <div class="payment-method-box selected" id="method-qris-wrap" onclick="selectPaymentMethod('qris')">
+        <i class="fa-solid fa-qrcode" style="font-size: 24px; color: var(--primary);"></i>
+        <div>
+          <strong style="display: block; font-size: 14px;">Scan QRIS</strong>
+          <span style="font-size: 11px; color: var(--text-muted);">Gopay, OVO, Dana, LinkAja, BCA Mobile</span>
+        </div>
+      </div>
+      
+      <div class="payment-method-box" id="method-bank-wrap" onclick="selectPaymentMethod('bank')">
+        <i class="fa-solid fa-building-columns" style="font-size: 24px; color: var(--primary);"></i>
+        <div>
+          <strong style="display: block; font-size: 14px;">Transfer Bank Mandiri / BCA</strong>
+          <span style="font-size: 11px; color: var(--text-muted);">Transfer ATM, Internet Banking atau M-Banking</span>
+        </div>
+      </div>
+
+      <!-- QRIS View -->
+      <div id="payment-view-qris" class="payment-detail-card animate-fade">
+        <img id="pay-qris-image" src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=Sibeen%20Shoes%20Care" alt="QRIS Code Sibeen" class="qris-img">
+        <p class="text-center" style="font-size: 11px; color: var(--text-muted);">Scan kode QR di atas menggunakan aplikasi e-wallet Anda.</p>
+      </div>
+
+      <!-- Bank Transfer View -->
+      <div id="payment-view-bank" class="payment-detail-card animate-fade" style="display: none;">
+        <div style="margin-bottom: 12px; font-size:13px; border-bottom: 1px solid var(--border); padding-bottom: 8px;">
+          <p><strong>Bank Mandiri:</strong> 157-00-1234567-8</p>
+          <p><strong>Atas Nama:</strong> Budi Ahmad Rimba (Sibeen)</p>
+        </div>
+        <div style="font-size:13px;">
+          <p><strong>Bank BCA:</strong> 809-5432-109</p>
+          <p><strong>Atas Nama:</strong> Budi Ahmad Rimba (Sibeen)</p>
+        </div>
+      </div>
+
+      <!-- Proof Upload Form -->
+      <form id="payment-proof-form">
+        <input type="hidden" id="pay-order-code-hidden">
+        <div class="form-group" style="margin-bottom: 20px;">
+          <label class="form-label">Upload Bukti Transfer / Capture Sukses <span>*</span></label>
+          <div class="file-upload" style="padding: 16px;">
+            <input type="file" id="pay-proof-file" class="file-upload-input" accept="image/*" required>
+            <i class="fa-solid fa-file-arrow-up file-upload-icon" style="font-size: 20px;"></i>
+            <div class="file-upload-text" style="font-size: 11px;">Klik untuk upload bukti bayar</div>
+          </div>
+          <div class="file-preview" id="pay-proof-preview" style="margin-top: 8px;">
+            <img src="" alt="Bukti Transfer" style="max-height: 80px;">
+          </div>
+        </div>
+        <button type="submit" class="btn btn-success w-full"><i class="fa-solid fa-circle-check"></i> Konfirmasi Pembayaran</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Script JS -->
+  <script src="app.js"></script>
+</body>
+</html>
